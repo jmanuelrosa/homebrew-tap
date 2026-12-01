@@ -14,8 +14,8 @@
 #   4. Users: `brew install --cask jmanuelrosa/tap/triage`.
 
 cask "triage" do
-  version "0.3.2"
-  sha256 "c6ca09346a3df2303391a3f3e42c55e07bdaa44b59d61f6eb82c97a7e12d63b5"
+  version "0.4.0"
+  sha256 "8ec1ac2b3e7872ad382eb97ba8e2957a1e694f768da1425b56f95c8d5db11405"
 
   url "https://github.com/jmanuelrosa/triage/releases/download/v#{version}/Triage-#{version}.zip"
   name "Triage"
