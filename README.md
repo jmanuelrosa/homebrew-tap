@@ -1,6 +1,6 @@
 # homebrew-tap
 
-Personal Homebrew tap for [@jmanuelrosa](https://github.com/jmanuelrosa)'s macOS apps.
+Personal Homebrew tap for [@jmanuelrosa](https://github.com/jmanuelrosa)'s command-line tools and macOS apps.
 
 ## Install
 
@@ -10,6 +10,17 @@ brew install --cask jmanuelrosa/tap/<cask>
 
 That single command auto-resolves `jmanuelrosa/tap` to this repo, adds the tap, and installs the cask. Updates land via `brew upgrade --cask <cask>`.
 
+## Formulae
+
+```sh
+brew install jmanuelrosa/tap/kura
+brew upgrade jmanuelrosa/tap/kura
+```
+
+| Formula | What it does | Source |
+|---------|--------------|--------|
+| [`kura`](Formula/kura.rb) | Manages coding-agent skills, agents, and bundles from one catalog. | [jmanuelrosa/kura](https://github.com/jmanuelrosa/kura) |
+
 ## Casks
 
 | Cask | What it does | Source |
@@ -18,7 +29,7 @@ That single command auto-resolves `jmanuelrosa/tap` to this repo, adds the tap, 
 
 ## Issues
 
-Cask-install or update problems belong here. Bugs in the apps themselves belong in the linked source repo.
+Homebrew install or update problems belong here. Bugs in the tools or apps themselves belong in the linked source repo.
 
 ## License
 
