@@ -14,8 +14,8 @@
 #   4. Users: `brew install --cask jmanuelrosa/tap/triage`.
 
 cask "triage" do
-  version "0.4.0"
-  sha256 "8ec1ac2b3e7872ad382eb97ba8e2957a1e694f768da1425b56f95c8d5db11405"
+  version "0.4.1"
+  sha256 "d65dbecd9f3b09a7e28dda5931176a2cf319eeec0ce43c03a476768bc95e5d5f"
 
   url "https://github.com/jmanuelrosa/triage/releases/download/v#{version}/Triage-#{version}.zip"
   name "Triage"
@@ -23,15 +23,6 @@ cask "triage" do
   homepage "https://github.com/jmanuelrosa/triage"
 
   app "Triage.app"
-
-  # Triage is unsigned during beta. Strip the Gatekeeper quarantine attribute
-  # so the app launches without the "cannot be opened" dialog. Remove this
-  # block once Triage ships with a Developer ID + notarization.
-  postflight do
-    system_command "/usr/bin/xattr",
-                   args: ["-dr", "com.apple.quarantine", "#{appdir}/Triage.app"],
-                   sudo: false
-  end
 
   # `brew uninstall --zap` removes user config too. Default uninstall keeps it.
   zap trash: [
